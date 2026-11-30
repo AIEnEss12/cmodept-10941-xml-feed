@@ -2,44 +2,19 @@
 <merchant_offers xmlns="odept">
   <offers>
     <offer>
-      <id>SKU-TEST-1</id>
+      <id>111</id>
       <prices>
         <region>
-          <region>KAZ-750000000</region>
+          <region>KAZ-ALL</region>
           <items>
             <items>
-              <amount>1000</amount>
+              <amount>5000</amount>
               <currency>KZT</currency>
-              <min_quantity>0</min_quantity>
-            </items>
-            <items>
-              <amount>900</amount>
-              <currency>KZT</currency>
-              <min_quantity>10</min_quantity>
-            </items>
-            <items>
-              <amount>800</amount>
-              <currency>KZT</currency>
-              <min_quantity>50</min_quantity>
+              <min_quantity>1</min_quantity>
             </items>
           </items>
         </region>
       </prices>
-      <stocks>
-        <region>
-          <region>KAZ-750000000</region>
-          <items>
-            <items>
-              <address_id>00000000-0000-0000-0000-000000000001</address_id>
-              <quantity/>
-            </items>
-            <items>
-              <address_id>00000000-0000-0000-0000-000000000002</address_id>
-              <quantity>0</quantity>
-            </items>
-          </items>
-        </region>
-      </stocks>
     </offer>
   </offers>
 </merchant_offers>
