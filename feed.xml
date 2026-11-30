@@ -5,16 +5,36 @@
       <id>111</id>
       <prices>
         <region>
-          <region>KAZ-ALL</region>
+          <region>KAZ-750000000</region>
           <items>
             <items>
               <amount>5000</amount>
               <currency>KZT</currency>
               <min_quantity>1</min_quantity>
             </items>
+            <items>
+              <amount>4500</amount>
+              <currency>KZT</currency>
+              <min_quantity>10</min_quantity>
+            </items>
           </items>
         </region>
       </prices>
+      <stocks>
+        <region>
+          <region>KAZ-750000000</region>
+          <items>
+            <items>
+              <address_id>3071d709-0fec-4d25-938f-96358896e317</address_id>
+              <quantity>10</quantity>
+            </items>
+            <items>
+              <address_id>6ce6fadd-7412-4992-b85e-a249d352f3b9</address_id>
+              <quantity>5</quantity>
+            </items>
+          </items>
+        </region>
+      </stocks>
     </offer>
   </offers>
 </merchant_offers>
